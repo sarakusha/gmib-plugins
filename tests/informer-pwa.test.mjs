@@ -8,7 +8,7 @@ const source = fs.readFileSync(
   "utf8",
 );
 const scope = "http://localhost:3000/plugins/informer/public/";
-const cacheName = "informer-ui-15";
+const cacheName = "informer-ui-16";
 
 function worker() {
   const listeners = new Map();

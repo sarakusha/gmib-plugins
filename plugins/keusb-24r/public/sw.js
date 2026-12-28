@@ -1,4 +1,4 @@
-const CACHE = "keusb-24r-ui-6";
+const CACHE = "keusb-24r-ui-7";
 const base = new URL(self.registration.scope);
 const shell = [
   "control.html",

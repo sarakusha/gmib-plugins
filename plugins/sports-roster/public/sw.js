@@ -1,4 +1,4 @@
-const CACHE = "sports-roster-ui-1";
+const CACHE = "sports-roster-ui-2";
 const shell = [
   "control.html",
   "app.css",

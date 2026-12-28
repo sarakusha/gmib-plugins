@@ -1,4 +1,4 @@
-const CACHE = "informer-ui-15";
+const CACHE = "informer-ui-16";
 const base = new URL(self.registration.scope);
 const shell = [
   "control.html",
