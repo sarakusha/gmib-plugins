@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-19T05:47:20.394Z",
+  "generatedAt": "2026-12-28T05:53:24.775Z",
   "source": "https://github.com/sarakusha/gmib-plugins",
   "plugins": [
     {
       "manifest": {
         "id": "icehockey",
         "name": "Хоккей",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "description": "Счёт, системный таймер и штрафы. Работает без базы составов.",
         "gmibApi": "^1.1.0",
         "main": "backend/main.cjs",
@@ -70,16 +70,16 @@
       },
       "repository": "https://github.com/sarakusha/gmib-plugins",
       "release": {
-        "url": "https://github.com/sarakusha/gmib-plugins/releases/download/icehockey-v1.0.0/icehockey.gmib-plugin",
-        "sha256": "eb40129b0f5c8698e244f88b8b5ddd56a49d70ee1a63bfac70e50998a3afcd8c",
-        "size": 36937
+        "url": "https://github.com/sarakusha/gmib-plugins/releases/download/icehockey-v1.0.1/icehockey.gmib-plugin",
+        "sha256": "582648c77fec5dee9c238f07277d8f7a39df839f796c2a23ed31a773f2067005",
+        "size": 37020
       }
     },
     {
       "manifest": {
         "id": "informer",
         "name": "Informer — часы и погода",
-        "version": "1.0.4",
+        "version": "1.0.5",
         "description": "Адаптивные часы, дата и погода с кешем и суточным бюджетом запросов.",
         "gmibApi": "^1.2.0",
         "main": "dist/main.cjs",
@@ -111,16 +111,16 @@
       },
       "repository": "https://github.com/sarakusha/gmib-plugins",
       "release": {
-        "url": "https://github.com/sarakusha/gmib-plugins/releases/download/informer-v1.0.4/informer.gmib-plugin",
-        "sha256": "cd680f77407118ddf5d9537783fcf81db70be2f52c8fcd4d4d9a58fcb481a9b5",
-        "size": 500115
+        "url": "https://github.com/sarakusha/gmib-plugins/releases/download/informer-v1.0.5/informer.gmib-plugin",
+        "sha256": "1951f9b7cb66408a23295e2d560c5e54f93ed1b80dd2ce2f8a88c5d6df4c62e7",
+        "size": 500245
       }
     },
     {
       "manifest": {
         "id": "keusb-24r",
         "name": "KeUSB-24R",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "description": "Управление четырьмя реле: вручную, по времени и освещённости.",
         "gmibApi": "^1.3.0",
         "main": "dist/main.cjs",
@@ -143,9 +143,9 @@
       },
       "repository": "https://github.com/sarakusha/gmib-plugins",
       "release": {
-        "url": "https://github.com/sarakusha/gmib-plugins/releases/download/keusb-24r-v1.0.0/keusb-24r.gmib-plugin",
-        "sha256": "3aed0b9d07c86f92d94a7d4da641312091a0152f519c8c7a699f0ee2da77963c",
-        "size": 24130
+        "url": "https://github.com/sarakusha/gmib-plugins/releases/download/keusb-24r-v1.0.1/keusb-24r.gmib-plugin",
+        "sha256": "a3a861e6b6152dd124090a39a5f278b3418d41d5cae3aa5132ff4743f606555b",
+        "size": 24302
       }
     },
     {
@@ -230,7 +230,7 @@
       "manifest": {
         "id": "sports-roster",
         "name": "Составы команд",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "description": "Общий справочник команд и участников для спортивных плагинов.",
         "gmibApi": "^1.1.0",
         "main": "backend/main.cjs",
@@ -255,9 +255,9 @@
       },
       "repository": "https://github.com/sarakusha/gmib-plugins",
       "release": {
-        "url": "https://github.com/sarakusha/gmib-plugins/releases/download/sports-roster-v1.0.0/sports-roster.gmib-plugin",
-        "sha256": "63b1d1d2acb6f9aaa3b82b386a030f381e59ee6ef12b89de0833021fd60eaba6",
-        "size": 19061
+        "url": "https://github.com/sarakusha/gmib-plugins/releases/download/sports-roster-v1.0.1/sports-roster.gmib-plugin",
+        "sha256": "ac860c22b5ce7129d9cb09f9f81762864aecaff9e5b3c7265b4037537c18754b",
+        "size": 19148
       }
     },
     {
