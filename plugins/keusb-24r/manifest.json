@@ -1,7 +1,7 @@
 {
   "id": "keusb-24r",
   "name": "KeUSB-24R",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Управление четырьмя реле: вручную, по времени и освещённости.",
   "gmibApi": "^1.3.0",
   "main": "dist/main.cjs",
